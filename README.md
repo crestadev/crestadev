@@ -60,4 +60,3 @@ Currently, I’m improving my skills in advanced Django concepts, APIs, and auto
 ## Contact
 - Email: [nameofdeev@gmail.com](mailto:nameofdeev@gmail.com)
 - Instagram: [@crestadev](https://instagram.com/crestadev)
-- Portfolio: (coming soon)
