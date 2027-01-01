@@ -1,4 +1,4 @@
-<img src="./assets/profile.svg" width="100%" alt="Dev Shrestha | Python Developer · AI, Data Analysis and Web Development">
+<img src="./assets/profile.svg" width="100%" alt="Dev Shrestha">
 
 I work on **computer vision and machine learning**. My projects range from tracking players in football videos to forecasting global CO₂ emissions and analysing how quickly New York City resolves service requests.
 

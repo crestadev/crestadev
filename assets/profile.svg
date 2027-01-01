@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="232" viewBox="0 0 1200 232" role="img" aria-labelledby="name desc">
-  <title id="name">Dev Shrestha | Python Developer</title>
-  <desc id="desc">Machine learning, data analysis and web development. A neural network connects to a chart inside a browser window.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="206" viewBox="0 13 1200 206" role="img" aria-labelledby="name desc">
+  <title id="name">Dev Shrestha</title>
+  <desc id="desc">A network of points connects to a line chart.</desc>
   <defs>
     <linearGradient id="night" x1="0" y1="0" x2="1" y2=".3">
       <stop stop-color="#091326"/><stop offset=".68" stop-color="#0c2437"/><stop offset="1" stop-color="#082433"/>
@@ -15,7 +15,7 @@
       <stop stop-color="#61efc7" stop-opacity=".40"/><stop offset="1" stop-color="#61efc7" stop-opacity=".02"/>
     </linearGradient>
     <mask id="right"><rect x="472" width="728" height="232" fill="url(#fade)"/></mask>
-    <clipPath id="banner"><rect width="1200" height="232" rx="18"/></clipPath>
+    <clipPath id="banner"><rect y="13" width="1200" height="206" rx="18"/></clipPath>
     <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#a7e9e0" opacity=".18"/>
     </pattern>
@@ -26,13 +26,7 @@
     <g mask="url(#right)">
       <rect x="472" width="728" height="232" fill="url(#dots)"/>
     </g>
-    <g font-family="Arial, Helvetica, sans-serif">
-      <path d="M54 47h44" stroke="#69f0ce" stroke-width="4"/>
-      <text x="115" y="54" fill="#85f5d9" font-size="21" font-weight="bold" letter-spacing="4">PYTHON DEVELOPER</text>
-      <text x="50" y="132" font-size="78" font-weight="bold" fill="#f6faff" letter-spacing="-3">Dev Shrestha</text>
-      <text x="54" y="185" font-size="31" fill="#d1e4f3" letter-spacing="-.6">AI, Data Analysis &amp; Web Development</text>
-    </g>
-    <!-- Input, hidden and output layers -->
+    <text x="53" y="146" fill="#f6faff" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="bold" letter-spacing="-3">Dev Shrestha</text>
     <g stroke="#77ddd9" stroke-width="1.75" fill="none" opacity=".38">
       <path d="M669 61 751 36 669 116 751 90 669 171 751 144 669 61 751 90"/>
       <path d="M669 171 751 36M669 116 751 144M669 61 751 198 669 116M669 171 751 198"/>
@@ -52,7 +46,6 @@
       <circle cx="832" cy="116" r="9"/><circle cx="903" cy="116" r="9"/>
     </g>
     <circle cx="903" cy="116" r="16" fill="none" stroke="#72fbd9" stroke-width="1.6" opacity=".6"/>
-    <!-- Web application with an illustrative time series -->
     <g stroke-linejoin="round" stroke-linecap="round">
       <rect x="944" y="42" width="207" height="148" rx="13" fill="#0d2237" stroke="#72e2d0" stroke-width="2.6"/>
       <path d="M944 77H1151" stroke="#49999c" stroke-width="1.6"/>
