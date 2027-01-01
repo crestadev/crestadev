@@ -1,17 +1,10 @@
-# Dev Shrestha
+<img src="./assets/tracking.svg" width="100%" alt="Dev Shrestha | Applied AI · Computer Vision and Machine Learning">
 
-I build web applications and APIs with Python and Django. I also work on computer vision and time-series forecasting.
+I work on **multi-object tracking** and **action recognition** in football video. I’m interested in how models keep track of individual players through occlusions and camera cuts.
 
-[Project CV (PDF)](https://github.com/crestadev/crestadev/blob/main/Dev-Shrestha-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/crestadev/) · [Email](mailto:nameofdeev@gmail.com) · [Instagram](https://instagram.com/crestadev)
+In my [jersey number study](https://github.com/crestadev/foulpraisal-jersey-study), I tested the same 110 player tracks under two conditions. Models scored **64–78 percentage points higher** when training included other tracks from the same match.
 
-## Selected projects
+**Vision & ML**  `Python` `PyTorch` `OpenCV` `YOLO` `ByteTrack` `scikit-learn`  
+**Data & APIs**  `NumPy` `pandas` `SQL` `FastAPI` `Django`
 
-- [Foulpraisal](https://github.com/crestadev/Foulpraisal) — Football video analysis for player tracking and foul review. [Experiments](https://github.com/crestadev/foulpraisal-research) · [Jersey number study](https://github.com/crestadev/foulpraisal-jersey-study)
-- [Global CO₂ Emissions Forecasting](https://github.com/crestadev/global-co2-emissions-forecasting) — Compared ARIMA, Prophet and LSTM forecasts with a naïve baseline.
-- [News Portal](https://github.com/crestadev/news-portal) — A Django site with article search, editorial tools and newsletter subscriptions.
-
-## Skills
-
-**Languages** · Python, JavaScript, Java, SQL  
-**Web and databases** · Django, Django REST Framework, FastAPI, React, MySQL, Oracle  
-**Data and vision** · pandas, NumPy, scikit-learn, PyTorch, TensorFlow, OpenCV
+[**View CV**](https://github.com/crestadev/crestadev/blob/main/CV.md) · [Download PDF](https://github.com/crestadev/crestadev/raw/refs/heads/main/Dev-Shrestha-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/crestadev/) · [Email](mailto:nameofdeev@gmail.com) · [Instagram](https://instagram.com/crestadev)
