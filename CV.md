@@ -51,7 +51,7 @@ Clouds Nepal Web Pvt. Ltd.
 - Integrated a fine-tuned R(2+1)D video classifier for potential foul detection and AI-assisted incident review.
 - Built live match management, role-based access control, public match reporting and Khalti payment integration.
 
-### [Smart Data Discovery](https://github.com/crestadev/Smart-Data-Dicovery) · Customer Service Request Analysis
+### [Smart Data Discovery](https://github.com/crestadev/Smart-Data-Discovery) · Customer Service Request Analysis
 
 **Technologies** · Python, pandas, NumPy
 
