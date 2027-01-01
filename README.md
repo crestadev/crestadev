@@ -1,10 +1,11 @@
-<img src="./assets/tracking.svg" width="100%" alt="Dev Shrestha | Applied AI · Computer Vision and Machine Learning">
+<img src="./assets/profile.svg" width="100%" alt="Dev Shrestha | Python Developer · AI, Data Analysis and Web Development">
 
-I work on **multi-object tracking** and **action recognition** in football video. I’m interested in how models keep track of individual players through occlusions and camera cuts.
+I work on **computer vision and machine learning**. My projects range from tracking players in football videos to forecasting global CO₂ emissions and analysing how quickly New York City resolves service requests.
 
-In my [jersey number study](https://github.com/crestadev/foulpraisal-jersey-study), I tested the same 110 player tracks under two conditions. Models scored **64–78 percentage points higher** when training included other tracks from the same match.
+I also build **web applications and APIs**. I enjoy automating repetitive tasks and designing simple interfaces that let people explore data for themselves.
 
-**Vision & ML**  `Python` `PyTorch` `OpenCV` `YOLO` `ByteTrack` `scikit-learn`  
-**Data & APIs**  `NumPy` `pandas` `SQL` `FastAPI` `Django`
+**AI & vision**  `Python` `PyTorch` `TensorFlow` `OpenCV` `scikit-learn`  
+**Data analysis**  `pandas` `NumPy` `Matplotlib` `SQL`  
+**Web development**  `Django` `FastAPI` `JavaScript` `React` `MySQL`
 
 [**View CV**](https://github.com/crestadev/crestadev/blob/main/CV.md) · [Download PDF](https://github.com/crestadev/crestadev/raw/refs/heads/main/Dev-Shrestha-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/crestadev/) · [Email](mailto:nameofdeev@gmail.com) · [Instagram](https://instagram.com/crestadev)
