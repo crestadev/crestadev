@@ -1,62 +1,17 @@
-# Hi, I'm Dev Shrestha
+# Dev Shrestha
 
-I'm a **Python and Django Developer** focused on building practical, reliable, and creative solutions.  
-Currently, I’m improving my skills in advanced Django concepts, APIs, and automation.
+I build web applications and APIs with Python and Django. I also work on computer vision and time-series forecasting.
 
----
+[Project CV (PDF)](https://github.com/crestadev/crestadev/blob/main/Dev-Shrestha-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/crestadev/) · [Email](mailto:nameofdeev@gmail.com) · [Instagram](https://instagram.com/crestadev)
 
-## About Me
-- Exploring **AI integrations with Django**
-- Interested in **backend development** and **automation tools**
-- Open to collaborating on open-source projects
-- Enjoys designing clean and functional interfaces
+## Selected projects
 
----
+- [Foulpraisal](https://github.com/crestadev/Foulpraisal) — Football video analysis for player tracking and foul review. [Experiments](https://github.com/crestadev/foulpraisal-research) · [Jersey number study](https://github.com/crestadev/foulpraisal-jersey-study)
+- [Global CO₂ Emissions Forecasting](https://github.com/crestadev/global-co2-emissions-forecasting) — Compared ARIMA, Prophet and LSTM forecasts with a naïve baseline.
+- [News Portal](https://github.com/crestadev/news-portal) — A Django site with article search, editorial tools and newsletter subscriptions.
 
-## Tech Stack
-**Languages:** Python, JavaScript, HTML, CSS  
-**Frameworks:** Django, Bootstrap  
-**Databases:** SQLite, MySQL  
-**Tools:** Git, GitHub, VS Code
+## Skills
 
----
-
-## GitHub Stats
-
-<table align="center">
-  <tr>
-    <td>
-      <img 
-        src="https://github-readme-stats.vercel.app/api?username=crestadev&show_icons=true&theme=transparent&card_width=380"
-        alt="GitHub Stats"
-        height="170"
-      />
-    </td>
-    <td>
-      <img 
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=crestadev&layout=compact&theme=transparent&card_width=380" 
-        alt="Top Languages"
-        height="170"
-      />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img 
-    src="https://streak-stats.demolab.com?user=crestadev&theme=transparent&hide_border=false&ring=555555&fire=555555&currStreakLabel=555555" 
-    alt="GitHub Streak" 
-    width="65%"
-    />
-</p>
-
-
-
-
-
----
-
-
-## Contact
-- Email: [nameofdeev@gmail.com](mailto:nameofdeev@gmail.com)
-- Instagram: [@crestadev](https://instagram.com/crestadev)
+**Languages** · Python, JavaScript, Java, SQL  
+**Web and databases** · Django, Django REST Framework, FastAPI, React, MySQL, Oracle  
+**Data and vision** · pandas, NumPy, scikit-learn, PyTorch, TensorFlow, OpenCV
