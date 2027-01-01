@@ -1,4 +1,4 @@
-<img src="./assets/profile.svg" width="100%" alt="Dev Shrestha">
+<img src="./assets/dev-shrestha.svg" width="100%" alt="Dev Shrestha">
 
 I work on **computer vision and machine learning**. My projects range from tracking players in football videos to forecasting global CO₂ emissions and analysing how quickly New York City resolves service requests.
 
